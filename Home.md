@@ -24,7 +24,7 @@
 ## Niveau supérieur (Pré-calcul et Calcul)
 | Sujet | Lien |
 | --- | --- |
-| Pré-calcul | [Pré-calcul](https://fr.khanacademy.org/math/precalculus) |
+| Pré-calcul | [Pré-calcul](https://en.khanacademy.org/math/precalculus) |
 | Calcul différentiel et intégral | [Calcul](https://fr.khanacademy.org/math/calculus-1) |
 
 ## Niveau expert (Mathématiques avancées)
